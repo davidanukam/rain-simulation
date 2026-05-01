@@ -16,7 +16,9 @@ The simulation uses a custom `Drop` class to manage each particle.
 
 ### Parallax Effect
 Unlike standard rain simulations, the visual position of the rain is calculated using an offset:
+
 $$\text{Offset} = \frac{\text{Center - MousePos}}{25}$$
+
 This offset is applied during the draw call, meaning the raindrops appear to react to the "camera" movement as you move your mouse.
 
 ### Coordinate Wrapping
